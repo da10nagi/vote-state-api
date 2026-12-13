@@ -1,17 +1,16 @@
 # vote-state-api
 
-A state-transition API for festival voting, rebuilt with DB-level constraints
+A state-transition API for festival voting, rebuilt with DB-level constraints  
 大学祭の投票システムで弱かった信頼境界を作り直す、状態遷移APIの実装
 
 ## 背景
-大学祭の投票企画で総投票数を約8000件処理した。
+大学祭の投票企画で総投票数を約8000件処理した。  
 自分の理解の浅さ改善とプロジェクトのコードの補強をしたい。
-二重投票防止がアプリ側チェック依存でDB制約がなかった。
 
 ## 仕様
 全企画投票可能、各企画1人1回・1端末、実施日のみ投票可能、3部門すべて投票で抽選券を各日1枚・最大3枚。
 
 ## 設計で証明したいこと
 AIにたよりすぎない最低限のコード記述能力。
-状態遷移表、認証・認可、DB複合ユニーク制約、冪等性、監査ログへの理解。
+状態遷移表、認証・認可、冪等性、監査ログへの理解。
 設計文書とテスト記述能力。
